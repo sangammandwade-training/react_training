@@ -1,16 +1,53 @@
-# React + Vite
+# React Todo List Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Todo List application built using React.js and Vite.
 
-Currently, two official plugins are available:
+The application allows users to add, edit, complete, delete, and filter todo items. It demonstrates basic React concepts such as components, state, props, event handling, conditional rendering, list rendering, and state updates.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application supports the following features:
 
-## Expanding the ESLint configuration
+- Add a new todo
+- Display all todos
+- Edit pending todos
+- Cancel an edit
+- Confirm an edited todo
+- Mark a todo as completed
+- Delete completed todos
+- Display completed todos with a different visual style
+- Filter todos by:
+  - All
+  - Pending
+  - Completed
+- Display completed todos before pending todos in the All view
+- Display a message when no todos are available
+- Confirm before deleting a todo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- HTML
+- CSS
+- npm
+
+---
+
+## Prerequisites
+
+Before running the project, make sure the following are installed:
+
+- Node.js
+- npm
+
+Check the installed versions using:
+
+```bash
+node -v
+npm -v
